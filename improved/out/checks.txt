@@ -1,0 +1,29 @@
+PASS  employment and tradable employment, hand-made records: ours {(24, 2012): (22.5, 3.75), (24, 2022): (40.0, 40.0), (33, 2012): (7.5, 1.25)} / target {(24, 2012): (22.5, 3.75), (33, 2012): (7.5, 1.25), (24, 2022): (40.0, 40.0)}
+PASS  controls, FTE-weighted mean (10*1+40*3)/4: ours 32.5 / target 32.5
+PASS  employment, a cell absent in one of two months counts it as zero: ours {(24, 2012): 15.0, (24, 2022): 40.0, (33, 2012): 15.0} / target {(24, 2012): 15.0, (33, 2012): 15.0, (24, 2022): 40.0}
+PASS  controls through uneven crosswalk links (groups 24, 33): ours (30.0, 35.714285714285715) / target (30.0, 35.714285714285715)
+PASS  Eurostat stand-in rows kept: ours [['AUT', 24, 2012, 104.3], ['GRC', 24, 2012, 7.0]] / target [['AUT', 24, 2012, 104.3], ['GRC', 24, 2012, 7.0]]
+PASS  coefficient vs statsmodels: ours 40.064538171293464 / target 40.06453817129348
+PASS  HC1 s.e. vs statsmodels: ours 2.1165158523821814 / target 2.116515852382183
+PASS  sample cells vs separate code (786 planted): ours 786 / target 786
+PASS  exposure, max gap to separate code: ours 6.233902283270254e-14 / target 0.0
+PASS  growth_pct, max gap to separate code: ours 9.521272659185342e-13 / target 0.0
+PASS  trade, max gap to separate code: ours 2.220446049250313e-15 / target 0.0
+PASS  software, max gap to separate code: ours 1.4210854715202004e-14 / target 0.0
+PASS  robot, max gap to separate code: ours 2.842170943040401e-14 / target 0.0
+PASS  offshor, max gap to separate code: ours 1.1102230246251565e-16 / target 0.0
+PASS  occupations: 36, none excluded: ours 36 / target 36
+PASS  countries: 22: ours 22 / target 22
+PASS  col2_with coefficient vs separate code: ours 51.06515717609245 / target 51.06515717600871
+PASS  col2_with s.e. vs separate code: ours 1.4475119085000894 / target 1.4475119084991561
+PASS  col2_without coefficient vs separate code: ours 56.01069303269929 / target 56.01069303270125
+PASS  col2_without s.e. vs separate code: ours 2.435830441014651 / target 2.4358304410147147
+PASS  col1_with coefficient vs separate code: ours 0.37118133763636085 / target 0.3711813376357464
+PASS  col1_with s.e. vs separate code: ours 0.010809216832112204 / target 0.010809216832104665
+PASS  col1_without coefficient vs separate code: ours 0.4099995368901277 / target 0.409999536890142
+PASS  col1_without s.e. vs separate code: ours 0.017996415652490327 / target 0.01799641565249083
+PASS  s.d. of exposure and headline vs separate code: ours 8.914963160555516 / target 8.914963160540697
+PASS  growth vs planted growth (made-up weights rounded to 4 decimals): ours 1.5003597439999794e-06 / target 0.0
+PASS  (diagnostic) column 2 slope near the planted 50 (noise only): ours 51.065 / target 50.0
+PASS  note 8: 0.176 * 64.09928, one decimal: ours 11.3 / target 11.3
+PASS  note 31: 0.176 * -4.76429, two decimals: ours -0.84 / target -0.84

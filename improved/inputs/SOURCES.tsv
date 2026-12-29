@@ -1,0 +1,6 @@
+file	address	date	sha256
+frs/mturk_mapping_matrix.dta	https://raw.githubusercontent.com/AIOE-Data/AIOE/main/Input/mturk_mapping_matrix.dta (Felten, Raj and Seamans, public repository; copied from the census project's build of study 1835, fetched there the same day)	2026-12-28	22e8ec467acedd11924c64c5e5d13e665447ee67fb4b3a52d717cebe0cca14ee
+frs/application_list.dta	https://raw.githubusercontent.com/AIOE-Data/AIOE/main/Input/application_list.dta (same origin; all ten applications weighted 1)	2026-12-28	38726553400e526d61db50cc50d06dd0eed499614c609f28438fa9f25f5feffc
+(probe only, not an input) Eurostat lfsa_egai2d, AT NO UK, OC24, sex T, age Y_GE15, 2012 2019 2022	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d (thousand persons; dataset updated 2026-12-10)	2026-12-28	-
+(private, not held) the author's and the companion's task list, task groups, ability-task link	not published	-	-
+(not held) PIAAC files with two-digit ISCO for 22 countries; EU-LFS and UK-LFS microdata; CPS basic monthly 2012 and 2022; crosswalks; Webb (2020) and Autor and Dorn (2013) occupation scores	see IMPROVEMENT-REPORT.md, section 7	-	-
