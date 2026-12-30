@@ -5,8 +5,8 @@
 | Study | Who will be the workers most affected by AI? A closer look at the impact of AI on women, low-skilled workers and other groups |
 | Authors | Marguerita Lane, 2024 |
 | Version used | OECD Artificial Intelligence Papers No. 26, October 2024, https://doi.org/10.1787/14dc6f89-en |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: the code now exists; it cannot run, because the link of abilities to survey tasks behind the exposure measure is not published and two of the inputs need an application; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: the code now exists; it cannot run, because the link of abilities to survey tasks behind the exposure measure is not published and two of the inputs need an application; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Opus 5.5 (search, code and tests), under the census project's improvement protocol |
 | Cost | 6.34 dollars at API list prices: 3.56 for the searches, the code and its checks and 2.78 for the second check and this repository |
